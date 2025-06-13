@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="52113dc1-67cb-4c7a-bb12-f16d02c248e2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/android/app-release.apk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/android/flipboard.apk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/start-appium-bg.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/start-emulator-bg.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/uploadApk.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/config/Configuration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/config/ConfigurationManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/driver/DriverFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/driver/IDriver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/driver/Platform.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/driver/manager/AndroidDriverManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/driver/manager/IOSDriverManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/exception/PlatformNotSupportedException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Android/create_super_app_account/ActivatePageAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Android/create_super_app_account/ConfirmPinPageAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Android/create_super_app_account/CreatePinPageAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Android/create_super_app_account/VerifyPhonePageAction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Android/flipboardActions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Android/onboarding/OnboardingPageActions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Ios/create_super_app_account/ActivatePageActions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Ios/create_super_app_account/ConfirmPinPageActions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Ios/create_super_app_account/CreatePinPageActions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/Ios/create_super_app_account/VerifyPhonePageActions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/page_action/common/CommonWaitElement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/Android/create_super_app_account/ActivatePage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/Android/create_super_app_account/ConfirmPinPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/Android/create_super_app_account/CreatePinPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/Android/create_super_app_account/VerifyPhonepage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/Android/onboarding/OnboardingPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/Ios/create_super_app_account/ActivatePage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/Ios/create_super_app_account/ConfirmPinPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/Ios/create_super_app_account/CreatePinPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/Ios/create_super_app_account/VerifyPhonepage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/pagecomponent/flipboard/Home.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cbe/test/BaseTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/conf/android.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/conf/cloud.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/conf/general.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/conf/ios.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/log4j2.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/cbe/android/FlipboardTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/cbe/android/OnBoardingTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/devices/testing-cloud.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/devices/testng-local.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="2xocyD9TGBG9n5zreA9jZ7uu9fC" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/zodabit/Documents/CBEProject/CBE-SuperApp-Mobile-UI-Automation"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="52113dc1-67cb-4c7a-bb12-f16d02c248e2" name="Changes" comment="" />
+      <created>1748608118379</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1748608118379</updated>
+    </task>
+    <servers />
+  </component>
+</project>
